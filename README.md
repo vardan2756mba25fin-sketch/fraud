@@ -149,7 +149,7 @@ Google Sheet Notifications
 
 ## 👨‍💻 Author
 
-**Aditya Chaudhry**
+**Vardan Makkar**
 
 MBA Finance | Financial Analytics | AI & Automation Enthusiast
 
